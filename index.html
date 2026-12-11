@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bazaar Row - Multi-Vendor Marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><a class="logo" href="#home">Bazaar Row</a>
+<nav><a href="#home" data-nav="home">Home</a><a href="#products" data-nav="products">Products</a><a href="#vendors" data-nav="vendors">Vendors</a></nav>
+<button class="btn alt sm" id="cartBtn">Cart (<span id="cartCount">0</span>)</button></header>
+<main id="app"></main>
+<footer><div><h4>Bazaar Row</h4><p>Many sellers. One checkout.</p></div>
+<div><h4>Contact</h4><a href="mailto:support@bazaarrow.example">support@bazaarrow.example</a><a href="tel:+27110000000">011 000 0000</a><p>Johannesburg, South Africa</p></div>
+<div><h4>Follow us</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div></footer>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart"><div class="row"><h3>Your cart</h3><button class="btn ghost sm" id="closeCart">Close</button></div>
+<div class="list" id="cartList"></div><div class="row"><b>Total</b><span class="price" id="cartTotal">R0.00</span></div>
+<div class="row" style="margin-top:.8rem"><button class="btn ghost sm" id="clearBtn">Clear cart</button><a class="btn" href="#checkout">Checkout</a></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/data.js"></script><script src="js/app.js"></script></body></html>
