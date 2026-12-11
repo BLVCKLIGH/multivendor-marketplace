@@ -1,13 +1,28 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bazaar Row - Multi-Vendor Marketplace</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body>
+<html lang="en" data-theme="aurora"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bazaar Row | Multi-Vendor Marketplace</title>
+<meta name="description" content="Bazaar Row is a demo multi-vendor marketplace with 10 vendors and 50+ products from brands like Nike, Apple, Sony and CeraVe. One cart, one checkout.">
+<meta name="theme-color" content="#0b0a1f" id="metaTheme">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%237c3aed'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle'%3E%F0%9F%9B%8D%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("mm_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#app">Skip to content</a>
 <header class="nav"><a class="logo" href="#home">Bazaar Row</a>
-<nav><a href="#home" data-nav="home">Home</a><a href="#products" data-nav="products">Products</a><a href="#vendors" data-nav="vendors">Vendors</a></nav>
+<nav aria-label="Main"><a href="#home" data-nav="home">Home</a><a href="#products" data-nav="products">Products</a><a href="#vendors" data-nav="vendors">Vendors</a></nav>
+<div class="theme"><button class="btn ghost sm" id="themeBtn" aria-haspopup="true" aria-expanded="false" aria-controls="themeMenu"><span aria-hidden="true">🎨</span> Theme</button>
+<div class="theme-menu" id="themeMenu" role="menu" aria-label="Background theme" hidden>
+<button role="menuitemradio" data-theme-opt="aurora"><i style="--s:linear-gradient(135deg,#7c3aed,#06b6d4)"></i>Aurora</button>
+<button role="menuitemradio" data-theme-opt="midnight"><i style="--s:linear-gradient(135deg,#1d4ed8,#0b1020)"></i>Midnight</button>
+<button role="menuitemradio" data-theme-opt="ocean"><i style="--s:linear-gradient(135deg,#0d9488,#0369a1)"></i>Ocean</button>
+<button role="menuitemradio" data-theme-opt="sunset"><i style="--s:linear-gradient(135deg,#fb923c,#f472b6)"></i>Sunset (light)</button>
+<button role="menuitemradio" data-theme-opt="clean"><i style="--s:linear-gradient(135deg,#e0e7ff,#cffafe)"></i>Clean (light)</button></div></div>
 <button class="btn alt sm" id="cartBtn">Cart (<span id="cartCount">0</span>)</button></header>
 <main id="app"></main>
-<footer><div><h4>Bazaar Row</h4><p>Many sellers. One checkout.</p></div>
+<footer><div><h4>Bazaar Row</h4><p>Many sellers. One checkout.</p><p class="small">Demo project. Prices, stock, ratings and reviews are sample data. Brand names belong to their owners and are used for illustration only. Photos by Unsplash contributors.</p></div>
 <div><h4>Contact</h4><a href="mailto:support@bazaarrow.example">support@bazaarrow.example</a><a href="tel:+27110000000">011 000 0000</a><p>Johannesburg, South Africa</p></div>
 <div><h4>Follow us</h4><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LinkedIn</a></div></footer>
 <div class="scrim" id="scrim"></div>
